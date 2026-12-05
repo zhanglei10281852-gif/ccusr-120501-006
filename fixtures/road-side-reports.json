@@ -61,6 +61,7 @@
       "leave_at": 959,
       "old_next": "clinic",
       "new_next": "tent-4",
+      "scenario": "later-road-drill",
       "may_traverse": [
         "road5",
         "road6"
@@ -114,7 +115,7 @@
       "crate": "box-x2",
       "site": "hill",
       "at": 927,
-      "available_through": 949
+      "available_through": 951
     }
   ],
   "fallback": [
@@ -216,6 +217,7 @@
     },
     {
       "at": 948,
+      "received_before": 947,
       "held_by": "truck-8",
       "file": "clinic-record.sig",
       "bytes": [
@@ -225,12 +227,22 @@
       "whole_object": false
     },
     {
-      "at": 1024,
+      "at": 1023,
       "held_by": "clinic",
       "file": "clinic-record.bin",
       "bytes": [
         0,
         876
+      ],
+      "file_complete": true
+    },
+    {
+      "at": 1024,
+      "held_by": "clinic",
+      "file": "clinic-record.sig",
+      "bytes": [
+        0,
+        64
       ],
       "whole_object": true
     }
