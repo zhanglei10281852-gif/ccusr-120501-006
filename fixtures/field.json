@@ -87,6 +87,15 @@
         "R6-14:06",
         "R6-14:07"
       ]
+    },
+    {
+      "crate": "box-relay-4",
+      "seal": "ts44",
+      "boot": 1,
+      "seq": 2,
+      "manifest": "packing-17",
+      "opened": true,
+      "at": 892
     }
   ],
   "updates": [

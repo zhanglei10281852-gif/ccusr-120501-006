@@ -42,8 +42,8 @@
       ],
       "from_s": 930,
       "until_s": 951,
-      "goodput_Bps": 38,
-      "custody_limit_B": 760
+      "goodput_Bps": 47,
+      "custody_limit_B": 1050
     },
     {
       "id": "turn-hill",
@@ -51,10 +51,10 @@
         "truck-4",
         "hill"
       ],
-      "from_s": 968,
-      "until_s": 1005,
-      "goodput_Bps": 38,
-      "custody_limit_B": 700
+      "from_s": 929,
+      "until_s": 949,
+      "goodput_Bps": 52,
+      "custody_limit_B": 1080
     },
     {
       "id": "turn-7",
@@ -64,8 +64,8 @@
       ],
       "from_s": 1132,
       "until_s": 1150,
-      "goodput_Bps": 31,
-      "custody_limit_B": 680
+      "goodput_Bps": 57,
+      "custody_limit_B": 1080
     }
   ],
   "clock": [
@@ -110,17 +110,21 @@
   "already_durable_bytes": [
     {
       "route": "clinic-record",
+      "at_node": "truck-4",
       "range": [
         0,
         109
-      ]
+      ],
+      "at_s": 874
     },
     {
       "route": "field-edition",
+      "at_node": "truck-4",
       "range": [
         0,
         83
-      ]
+      ],
+      "at_s": 877
     }
   ]
 }

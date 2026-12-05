@@ -43,6 +43,13 @@
       "seal": "ts31",
       "batch": "R6-14",
       "count": 14
+    },
+    {
+      "id": "box-relay-4",
+      "seal": "ts44",
+      "manifest": "packing-17",
+      "batch": "T5-98",
+      "count": 1
     }
   ],
   "approval": [
