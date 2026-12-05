@@ -1,0 +1,61 @@
+{
+  "facility": "tent-4",
+  "device": "radio-desk-3",
+  "directory": "print-7",
+  "device_boot": 7,
+  "safeguard": {
+    "valid": [
+      930,
+      1010
+    ],
+    "issued_for": "tent-4",
+    "holder": "desk-vol-2",
+    "batch_scope": [
+      "T5-98"
+    ],
+    "proof": "field-edition",
+    "facility_transfer_epoch": 4
+  },
+  "events": [
+    {
+      "kind": "inspect",
+      "id": "local-636",
+      "short_code": 152,
+      "device_boot": 7,
+      "at": 937,
+      "evidence_ref": "ts24:45"
+    },
+    {
+      "kind": "actual_pickup",
+      "id": "local-637",
+      "short_code": 152,
+      "device_boot": 7,
+      "at": 945,
+      "evidence_ref": "ts44:2",
+      "count": 1
+    },
+    {
+      "kind": "return",
+      "id": "local-651",
+      "short_code": 152,
+      "device_boot": 7,
+      "at": 961,
+      "evidence_ref": "ts44:12",
+      "count": 1
+    }
+  ],
+  "lookup": [
+    {
+      "device_boot": 7,
+      "short_code": 152,
+      "batch": "T5-98",
+      "article": "T5-98:16"
+    },
+    {
+      "device_boot": 8,
+      "short_code": 152,
+      "batch": "R5-12",
+      "article": "R5-12:72"
+    }
+  ]
+}

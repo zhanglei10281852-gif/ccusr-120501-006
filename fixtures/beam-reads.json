@@ -1,0 +1,40 @@
+{
+  "gates": [
+    {
+      "counter": 4,
+      "crate_index": 4,
+      "start": 45,
+      "end": 47,
+      "actually_counted": 2,
+      "at": [
+        873,
+        881
+      ]
+    },
+    {
+      "counter": 5,
+      "crate_index": 44,
+      "start": 19,
+      "end": 20,
+      "actually_counted": 1,
+      "at": [
+        886,
+        892
+      ]
+    }
+  ],
+  "identities": [
+    {
+      "raw": 9816,
+      "article": "T5-98:16"
+    },
+    {
+      "raw": 1272,
+      "article": "R5-12:72"
+    },
+    {
+      "raw": 1407,
+      "article": "R6-14:07"
+    }
+  ]
+}
