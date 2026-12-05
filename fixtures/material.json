@@ -1,0 +1,74 @@
+{
+  "catalog": [
+    {
+      "version": "print-7",
+      "batch": "T5-98",
+      "name": "应急照明",
+      "supply": "d4",
+      "count": 22
+    },
+    {
+      "version": "catalog-9",
+      "batch": "R5-12",
+      "name": "应急照明",
+      "supply": "d9",
+      "count": 13
+    },
+    {
+      "version": "catalog-9",
+      "batch": "R6-14",
+      "name": "应急毯",
+      "supply": "p1",
+      "count": 27
+    }
+  ],
+  "crate": [
+    {
+      "id": "box-v4",
+      "manifest": "packing-16",
+      "seal": "ts24",
+      "batch": "T5-98",
+      "count": 9
+    },
+    {
+      "id": "box-v7",
+      "manifest": "packing-17",
+      "seal": "ts28",
+      "batch": "R5-12",
+      "count": 7
+    },
+    {
+      "id": "box-x2",
+      "manifest": "packing-17",
+      "seal": "ts31",
+      "batch": "R6-14",
+      "count": 14
+    }
+  ],
+  "approval": [
+    {
+      "site": "tent-4",
+      "request": "d4-light",
+      "allows": [
+        "T5-98"
+      ],
+      "quantity": 6
+    },
+    {
+      "site": "clinic",
+      "request": "clinic-backup",
+      "allows": [
+        "R5-12"
+      ],
+      "quantity": 5
+    },
+    {
+      "site": "hill",
+      "request": "new-blankets",
+      "allows": [
+        "R6-14"
+      ],
+      "quantity": 9
+    }
+  ]
+}

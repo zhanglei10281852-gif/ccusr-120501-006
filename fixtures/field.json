@@ -1,0 +1,142 @@
+{
+  "case": [
+    {
+      "id": "d4-light",
+      "owner": "tent-4",
+      "remaining": 6,
+      "deadline_s": 1020
+    },
+    {
+      "id": "clinic-backup",
+      "owner": "clinic",
+      "remaining": 5,
+      "deadline_s": 1230
+    },
+    {
+      "id": "new-blankets",
+      "owner": "hill",
+      "remaining": 9,
+      "deadline_s": 950
+    }
+  ],
+  "forms": [
+    {
+      "id": "paper-81",
+      "case": "d4-light",
+      "form_version": 3,
+      "batch": "T5-98",
+      "serial_start": 16,
+      "serial_end": 21
+    },
+    {
+      "id": "paper-84",
+      "case": "clinic-backup",
+      "form_version": 2,
+      "batch": "R5-12",
+      "serial_start": 72,
+      "serial_end": 76
+    }
+  ],
+  "physical": [
+    {
+      "crate": "box-v4",
+      "seal": "ts24",
+      "boot": 3,
+      "seq": 45,
+      "manifest": "packing-16",
+      "opened": true,
+      "at": 890
+    },
+    {
+      "crate": "box-v4",
+      "seal": "ts24",
+      "boot": 2,
+      "seq": 1,
+      "manifest": "packing-15",
+      "opened": false,
+      "at": 701
+    },
+    {
+      "crate": "box-v7",
+      "seal": "ts28",
+      "boot": 8,
+      "seq": 5,
+      "manifest": "packing-17",
+      "opened": true,
+      "at": 1136
+    },
+    {
+      "crate": "box-x2",
+      "seal": "ts31",
+      "boot": 6,
+      "seq": 8,
+      "manifest": "packing-17",
+      "opened": true,
+      "at": 924
+    },
+    {
+      "crate": "box-x2",
+      "seal": "ts31",
+      "boot": 6,
+      "seq": 10,
+      "manifest": "packing-17",
+      "opened": true,
+      "at": 929,
+      "item_reads": [
+        "R6-14:03",
+        "R6-14:06",
+        "R6-14:07"
+      ]
+    }
+  ],
+  "updates": [
+    {
+      "id": "check-8",
+      "case": "d4-light",
+      "batch": "R5-12",
+      "effective_at": 883,
+      "observed_at": 888
+    }
+  ],
+  "independent_warehouse_records": [
+    {
+      "at": 630,
+      "case": "clinic-backup",
+      "quantity": 5,
+      "box": "box-v7",
+      "contact": "turn-7"
+    },
+    {
+      "at": 671,
+      "case": "d4-light",
+      "quantity": 6,
+      "box": "box-v4",
+      "contact": "turn-6"
+    },
+    {
+      "at": 680,
+      "case": "new-blankets",
+      "quantity": 9,
+      "box": "box-x2",
+      "contact": "turn-hill"
+    }
+  ],
+  "scan_changes": [
+    {
+      "case": "d4-light",
+      "article": "T5-98:16",
+      "crate": "box-v4",
+      "observed_at": 873,
+      "seal": "ts24",
+      "at_old_count": 1
+    },
+    {
+      "case": "d4-light",
+      "article": "T5-98:16",
+      "crate": "box-relay-4",
+      "observed_at": 887,
+      "seal": "ts44",
+      "at_new_count": 1
+    }
+  ]
+}

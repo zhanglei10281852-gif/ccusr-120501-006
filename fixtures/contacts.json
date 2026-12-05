@@ -1,0 +1,126 @@
+{
+  "edge": [
+    {
+      "node": 24,
+      "site": "clinic",
+      "rx_frames": 9,
+      "catalog_slots": 4,
+      "boot": 11
+    },
+    {
+      "node": 43,
+      "site": "tent-4",
+      "rx_frames": 5,
+      "catalog_slots": 2,
+      "boot": 7
+    },
+    {
+      "node": 84,
+      "site": "hill",
+      "rx_frames": 7,
+      "catalog_slots": 3,
+      "boot": 18
+    }
+  ],
+  "contact": [
+    {
+      "id": "turn-5",
+      "sites": [
+        "hub",
+        "truck-4"
+      ],
+      "from_s": 880,
+      "until_s": 910,
+      "goodput_Bps": 42,
+      "custody_limit_B": 1160
+    },
+    {
+      "id": "turn-6",
+      "sites": [
+        "truck-4",
+        "tent-4"
+      ],
+      "from_s": 930,
+      "until_s": 951,
+      "goodput_Bps": 38,
+      "custody_limit_B": 760
+    },
+    {
+      "id": "turn-hill",
+      "sites": [
+        "truck-4",
+        "hill"
+      ],
+      "from_s": 968,
+      "until_s": 1005,
+      "goodput_Bps": 38,
+      "custody_limit_B": 700
+    },
+    {
+      "id": "turn-7",
+      "sites": [
+        "truck-4",
+        "clinic"
+      ],
+      "from_s": 1132,
+      "until_s": 1150,
+      "goodput_Bps": 31,
+      "custody_limit_B": 680
+    }
+  ],
+  "clock": [
+    {
+      "node": 24,
+      "boot": 11,
+      "node_s": 31,
+      "server_s": [
+        720,
+        723
+      ]
+    },
+    {
+      "node": 43,
+      "boot": 7,
+      "node_s": 3,
+      "server_s": [
+        686,
+        691
+      ]
+    },
+    {
+      "node": 84,
+      "boot": 18,
+      "node_s": 71,
+      "server_s": [
+        701,
+        706
+      ]
+    }
+  ],
+  "proof_policy": {
+    "format": "JSON payload with Ed25519 detached signature",
+    "at": "case material and official receipt for each route",
+    "route_transfers": [
+      "original bytes",
+      "detached signature",
+      "recipient custody receipt holds original digest"
+    ],
+    "confirmation_for_release": "full signed object persistence"
+  },
+  "already_durable_bytes": [
+    {
+      "route": "clinic-record",
+      "range": [
+        0,
+        109
+      ]
+    },
+    {
+      "route": "field-edition",
+      "range": [
+        0,
+        83
+      ]
+    }
+  ]
+}
