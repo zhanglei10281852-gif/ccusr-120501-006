@@ -1,0 +1,98 @@
+{
+  "vehicles": [
+    {
+      "truck": "truck-4",
+      "boot": 13,
+      "clock_s": [
+        27,
+        880
+      ],
+      "relay_slots": 2
+    },
+    {
+      "truck": "truck-8",
+      "boot": 7,
+      "clock_s": [
+        12,
+        881
+      ],
+      "relay_slots": 1
+    }
+  ],
+  "actual_contact": [
+    {
+      "truck": "truck-4",
+      "site": "hub",
+      "local_s": 27,
+      "state": "arrived",
+      "tx_durable_B": 192
+    },
+    {
+      "truck": "truck-4",
+      "site": "hub",
+      "local_s": 30,
+      "state": "handshake",
+      "contact": "turn-5"
+    },
+    {
+      "truck": "truck-4",
+      "site": "hub",
+      "local_s": 59,
+      "state": "disconnected"
+    },
+    {
+      "truck": "truck-8",
+      "site": "hub",
+      "local_s": 59,
+      "state": "handshake",
+      "contact": "turn-after"
+    },
+    {
+      "truck": "truck-8",
+      "site": "clinic",
+      "local_s": 156,
+      "state": "departed",
+      "contact": "pass-2"
+    }
+  ],
+  "route_changes": [
+    {
+      "truck": "truck-8",
+      "leave_at": 959,
+      "old_next": "clinic",
+      "new_next": "tent-4",
+      "may_traverse": [
+        "road5",
+        "road6"
+      ]
+    },
+    {
+      "truck": "truck-4",
+      "leave_at": 950,
+      "old_next": "tent-4",
+      "new_next": "hill",
+      "may_traverse": [
+        "road5",
+        "trailB"
+      ]
+    }
+  ],
+  "downstream_capacity": [
+    {
+      "site": "tent-4",
+      "store_available_B": 1050,
+      "radio_tx_time_s": [
+        930,
+        951
+      ]
+    },
+    {
+      "site": "hill",
+      "store_available_B": 1080,
+      "radio_tx_time_s": [
+        929,
+        949
+      ]
+    }
+  ]
+}
