@@ -1,0 +1,32 @@
+[
+  {
+    "fact": "terminal-startup",
+    "device": "node-91",
+    "boot": 1,
+    "at_s": 1200
+  },
+  {
+    "fact": "radio-point-attach",
+    "device": "node-91",
+    "point": "turn-new-a",
+    "at_s": 1201
+  },
+  {
+    "fact": "complete-message",
+    "device": "node-91",
+    "flow": [
+      91,
+      1,
+      1
+    ],
+    "at_s": 1210,
+    "sha256": "ec0ff15413050179d6f22771abd5f5bdd2de4cfbe91ecfd8e3415ba108c2a1d1"
+  },
+  {
+    "fact": "persisted-submission",
+    "device": "node-91",
+    "submission_id": "sub-ridge-001",
+    "path": "n91-b1-m1-sub-ridge-001.payload",
+    "at_s": 1210
+  }
+]

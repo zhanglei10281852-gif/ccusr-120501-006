@@ -1,0 +1,103 @@
+{
+ "receiver_id": "truck-9-hs",
+ "route": "ridge-new-ticket",
+ "total_size": 625,
+ "spans": [
+  {
+   "start": 0,
+   "end": 120,
+   "crc32": 1006285374,
+   "readback_ok": true,
+   "contiguous_prefix": 0
+  },
+  {
+   "start": 120,
+   "end": 260,
+   "crc32": 1495321661,
+   "readback_ok": true,
+   "contiguous_prefix": 120
+  },
+  {
+   "start": 260,
+   "end": 625,
+   "crc32": 1272843684,
+   "readback_ok": true,
+   "contiguous_prefix": 260
+  }
+ ],
+ "acks": [
+  {
+   "receiver": "truck-9-hs",
+   "route": "ridge-new-ticket",
+   "range": [
+    0,
+    120
+   ],
+   "bytes": 120,
+   "crc32": "3bfab23e",
+   "readback_ok": true,
+   "durable_prefix": 0,
+   "durable_ranges": [
+    [
+     0,
+     120
+    ]
+   ],
+   "http_x_object_sha256": "8296237a8585eabca5b758d1f99ea47155dca79eebbe90b2ba94894a216bc619",
+   "at_server_s": 1202
+  },
+  {
+   "receiver": "truck-9-hs",
+   "route": "ridge-new-ticket",
+   "range": [
+    120,
+    260
+   ],
+   "bytes": 140,
+   "crc32": "5920cc3d",
+   "readback_ok": true,
+   "durable_prefix": 120,
+   "durable_ranges": [
+    [
+     0,
+     120
+    ],
+    [
+     120,
+     260
+    ]
+   ],
+   "http_x_object_sha256": "8296237a8585eabca5b758d1f99ea47155dca79eebbe90b2ba94894a216bc619",
+   "at_server_s": 1203
+  },
+  {
+   "receiver": "truck-9-hs",
+   "route": "ridge-new-ticket",
+   "range": [
+    260,
+    625
+   ],
+   "bytes": 365,
+   "crc32": "4bde0da4",
+   "readback_ok": true,
+   "durable_prefix": 260,
+   "durable_ranges": [
+    [
+     0,
+     120
+    ],
+    [
+     120,
+     260
+    ],
+    [
+     260,
+     625
+    ]
+   ],
+   "http_x_object_sha256": "8296237a8585eabca5b758d1f99ea47155dca79eebbe90b2ba94894a216bc619",
+   "at_server_s": 1203
+  }
+ ],
+ "blob": "/workspace/state/new-route/recv-truck9.blob"
+}

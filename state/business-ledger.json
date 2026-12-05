@@ -1,0 +1,69 @@
+{
+  "applications": [
+    {
+      "flow": [
+        43,
+        7,
+        55
+      ],
+      "application_id": "req-43-210",
+      "case": "d4-light",
+      "site": "tent-4",
+      "requested_items": [
+        "灯",
+        "适配线"
+      ],
+      "count": 6,
+      "catalog_edition": "print-7",
+      "memo": "暂领联处借电",
+      "state": "accepted-from-framed-submission"
+    },
+    {
+      "flow": [
+        24,
+        11,
+        55
+      ],
+      "application_id": "req-24-35",
+      "case": "clinic-backup",
+      "site": "clinic",
+      "requested_items": [
+        "灯",
+        "配套底座"
+      ],
+      "count": 5,
+      "catalog_edition": "catalog-9",
+      "memo": "安置点照明",
+      "state": "accepted-from-framed-submission"
+    },
+    {
+      "flow": [
+        84,
+        18,
+        55
+      ],
+      "application_id": "req-84-98",
+      "case": "new-blankets",
+      "site": "hill",
+      "requested_items": [
+        "应急毯"
+      ],
+      "count": 9,
+      "catalog_edition": "catalog-9",
+      "memo": "当面保温器材",
+      "state": "accepted-from-framed-submission"
+    }
+  ],
+  "submissions": [
+    {
+      "submission_id": "sub-ridge-001",
+      "kind": "partial-delivery",
+      "state": "applied-and-receipted",
+      "at_s": 1210,
+      "count": 2,
+      "receipt": "ridge-counter-receipt.json",
+      "custody": "ridge-custody-receipt.json",
+      "idempotent_recommit": true
+    }
+  ]
+}

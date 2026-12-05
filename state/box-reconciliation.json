@@ -1,0 +1,170 @@
+{
+  "T5-98:16": {
+    "article": "T5-98:16",
+    "from": "box-v4",
+    "to": "box-relay-4",
+    "move_at": 887,
+    "authoritative_container_after_move": "box-relay-4",
+    "stale_old_container_reads": [],
+    "chain": [
+      {
+        "at": 873,
+        "container": "box-v4",
+        "source": "scan_change",
+        "mode": null,
+        "seal": "ts24",
+        "detail": {
+          "case": "d4-light",
+          "at_old_count": 1
+        }
+      },
+      {
+        "at": 873,
+        "container": "box-v4",
+        "source": "near-onboard",
+        "mode": "in_box",
+        "seal": null,
+        "detail": {
+          "counter": 4,
+          "boot": 7,
+          "scan": 45,
+          "tag": 9816,
+          "crc_ok": true
+        }
+      },
+      {
+        "at": 881,
+        "container": "box-v4",
+        "source": "near-onboard",
+        "mode": "split_out",
+        "seal": null,
+        "detail": {
+          "counter": 4,
+          "boot": 7,
+          "scan": 48,
+          "tag": 9816,
+          "crc_ok": true
+        }
+      },
+      {
+        "at": 886,
+        "container": "box-relay-4",
+        "source": "near-onboard",
+        "mode": "in_box",
+        "seal": null,
+        "detail": {
+          "counter": 5,
+          "boot": 1,
+          "scan": 19,
+          "tag": 9816,
+          "crc_ok": true
+        }
+      },
+      {
+        "at": 887,
+        "container": "box-relay-4",
+        "source": "scan_change",
+        "mode": null,
+        "seal": "ts44",
+        "detail": {
+          "case": "d4-light",
+          "at_new_count": 1
+        }
+      },
+      {
+        "at": 892,
+        "container": "box-relay-4",
+        "source": "near-onboard",
+        "mode": "taken",
+        "seal": null,
+        "detail": {
+          "counter": 5,
+          "boot": 1,
+          "scan": 22,
+          "tag": 9816,
+          "crc_ok": true
+        }
+      },
+      {
+        "at": 937,
+        "container": "counter:tent-4",
+        "source": "roster",
+        "mode": "inspect",
+        "seal": null,
+        "detail": {
+          "event_id": "local-636",
+          "evidence_ref": "ts24:45",
+          "count": null
+        }
+      },
+      {
+        "at": 952,
+        "container": "counter:tent-4",
+        "source": "roster",
+        "mode": "actual_pickup",
+        "seal": null,
+        "detail": {
+          "event_id": "local-637",
+          "evidence_ref": "ts44:2",
+          "count": 1
+        }
+      },
+      {
+        "at": 961,
+        "container": "counter:tent-4",
+        "source": "roster",
+        "mode": "return",
+        "seal": null,
+        "detail": {
+          "event_id": "local-651",
+          "evidence_ref": "ts44:12",
+          "count": 1
+        }
+      }
+    ],
+    "rule": "reads of the old box/version after the verified move are history, not a new receipt"
+  },
+  "gate_events": [
+    {
+      "counter": 4,
+      "crate_index": 4,
+      "start": 45,
+      "end": 47,
+      "actually_counted": 2,
+      "at": [
+        873,
+        881
+      ]
+    },
+    {
+      "counter": 5,
+      "crate_index": 44,
+      "start": 19,
+      "end": 20,
+      "actually_counted": 1,
+      "at": [
+        886,
+        892
+      ]
+    }
+  ],
+  "flags": [
+    {
+      "code": "batch-mismatch",
+      "message": "check-8 proposes R5-12 for d4-light at 883; quarantine for field check",
+      "refs": [
+        "check-8"
+      ]
+    }
+  ],
+  "article_fact_counts": {
+    "T5-98:16": 9,
+    "R5-12:72": 1,
+    "R5-12:73": 2,
+    "R5-12:74": 2,
+    "R5-12:75": 3,
+    "R6-14:07": 2,
+    "R6-14:09": 1,
+    "R6-14:10": 1
+  }
+}

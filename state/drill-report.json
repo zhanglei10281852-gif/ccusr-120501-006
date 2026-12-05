@@ -1,0 +1,740 @@
+{
+  "title": "救援配送多端打通联调报告",
+  "ok": true,
+  "summary": {
+    "total": 92,
+    "passed": 92,
+    "failed": 0
+  },
+  "checks": [
+    {
+      "name": "[Act 0 原始签件与既有读端互操作] envelope clinic-record signature + index",
+      "ok": true,
+      "detail": "sha256=e04e11487dbe size=876 problems=[]",
+      "evidence": null
+    },
+    {
+      "name": "[Act 0 原始签件与既有读端互操作] envelope field-edition signature + index",
+      "ok": true,
+      "detail": "sha256=21fa2ed8e73c size=841 problems=[]",
+      "evidence": null
+    },
+    {
+      "name": "[Act 0 原始签件与既有读端互操作] envelope hill-receipt signature + index",
+      "ok": true,
+      "detail": "sha256=62bac3d73e82 size=866 problems=[]",
+      "evidence": null
+    },
+    {
+      "name": "[Act 0 原始签件与既有读端互操作] compat check_delivery read all 3 envelopes",
+      "ok": true,
+      "detail": "{\"clinic-record\": {\"route\": \"clinic-record\", \"case\": \"clinic-backup\", \"next\": \"clinic\", \"issuer_not_before\": 880}, \"field-edition\": {\"route\": \"field-edition\", \"case\": \"d4-light\", \"next\": \"tent-4\", \"issuer_not_before\": 880}, \"hill-receipt\": {\"route\": \"hill-receipt\", \"case\": \"new-blankets\", \"next\": \"hill\", \"issuer_not_before\": 880}}",
+      "evidence": null
+    },
+    {
+      "name": "[Act 0 原始签件与既有读端互操作] compat legacy_pickup resolved roster articles",
+      "ok": true,
+      "detail": "[{\"kind\": \"inspect\", \"article\": \"T5-98:16\", \"evidence\": \"ts24:45\"}, {\"kind\": \"actual_pickup\", \"article\": \"T5-98:16\", \"evidence\": \"ts44:2\"}, {\"kind\": \"return\", \"article\": \"T5-98:16\", \"evidence\": \"ts44:12\"}]",
+      "evidence": null
+    },
+    {
+      "name": "[Act 0 原始签件与既有读端互操作] compat old_relay_reader generation-4 ranges",
+      "ok": true,
+      "detail": "{\"tray\": \"radio-relay-8\", \"next\": \"turn-early-recovery\", \"readable_ranges\": [[0, 109], [260, 437]]}",
+      "evidence": null
+    },
+    {
+      "name": "[Act 0 原始签件与既有读端互操作] compat warehouse_receipt read intake-old.srl",
+      "ok": true,
+      "detail": "[{\"seq\": 12, \"crate\": \"BX-30\", \"article\": \"R5-12:44\", \"operation\": \"R\", \"until\": 990, \"source\": \"site-old-40\"}, {\"seq\": 13, \"crate\": \"BX-30\", \"article\": \"R5-12:44\", \"operation\": \"X\", \"until\": 990, \"source\": \"old-event-41\"}, {\"seq\": 14, \"crate\": \"BX-31\", \"article\": \"R5-12:48\", \"operation\": \"B\", \"until\": 1000, \"source\": \"old-ticket-49\"}]",
+      "evidence": null
+    },
+    {
+      "name": "[Act 0 原始签件与既有读端互操作] compat runners reported no errors",
+      "ok": true,
+      "detail": "",
+      "evidence": null
+    },
+    {
+      "name": "[Act 0 原始签件与既有读端互操作] frames flow (43, 7, 55) reassembled",
+      "ok": true,
+      "detail": "{\"complete\": true, \"parts\": [0, 1, 2, 3, 4], \"duplicates\": 1, \"bad_crc\": 0, \"form_id\": \"req-43-210\", \"case\": \"d4-light\"}",
+      "evidence": null
+    },
+    {
+      "name": "[Act 0 原始签件与既有读端互操作] frames flow (24, 11, 55) reassembled",
+      "ok": true,
+      "detail": "{\"complete\": true, \"parts\": [0, 1, 2, 3, 4], \"duplicates\": 1, \"bad_crc\": 0, \"form_id\": \"req-24-35\", \"case\": \"clinic-backup\"}",
+      "evidence": null
+    },
+    {
+      "name": "[Act 0 原始签件与既有读端互操作] frames flow (84, 18, 55) reassembled",
+      "ok": true,
+      "detail": "{\"complete\": true, \"parts\": [0, 1, 2, 3, 4], \"duplicates\": 1, \"bad_crc\": 0, \"form_id\": \"req-84-98\", \"case\": \"new-blankets\"}",
+      "evidence": null
+    },
+    {
+      "name": "[Act 0 原始签件与既有读端互操作] frames nodes are 24/43/84",
+      "ok": true,
+      "detail": "",
+      "evidence": null
+    },
+    {
+      "name": "[Act 0 原始签件与既有读端互操作] tag-reader.bin 6 valid platen records",
+      "ok": true,
+      "detail": "",
+      "evidence": null
+    },
+    {
+      "name": "[Act 0 原始签件与既有读端互操作] native-clinic.bin 7 valid platen records",
+      "ok": true,
+      "detail": "",
+      "evidence": null
+    },
+    {
+      "name": "[Act 0 原始签件与既有读端互操作] cold media parsed 3 records (gen4 x2 + gen3 x1)",
+      "ok": true,
+      "detail": "",
+      "evidence": null
+    },
+    {
+      "name": "[Act 0 原始签件与既有读端互操作] intake-old.srl 3 CRC-valid entries",
+      "ok": true,
+      "detail": "",
+      "evidence": null
+    },
+    {
+      "name": "[Act 0 原始签件与既有读端互操作] clock map truck-8 local 59 -> server 928 (turn-after)",
+      "ok": true,
+      "detail": "mapped=928.0",
+      "evidence": null
+    },
+    {
+      "name": "[Act 0 原始签件与既有读端互操作] clock map truck-4 local 27 -> server 880 (hub arrival)",
+      "ok": true,
+      "detail": "",
+      "evidence": null
+    },
+    {
+      "name": "[Act 1 现场手持端分片帧与持久化提交] shuffled+duplicate frames reassemble submission",
+      "ok": true,
+      "detail": "parts=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10] dup=1 frames=11",
+      "evidence": null
+    },
+    {
+      "name": "[Act 1 现场手持端分片帧与持久化提交] independent per-frame CRC rejects corruption",
+      "ok": true,
+      "detail": "",
+      "evidence": null
+    },
+    {
+      "name": "[Act 1 现场手持端分片帧与持久化提交] boot change makes reused msgseq a distinct flow",
+      "ok": true,
+      "detail": "",
+      "evidence": null
+    },
+    {
+      "name": "[Act 1 现场手持端分片帧与持久化提交] complete message persisted with fsync and idempotent re-commit",
+      "ok": true,
+      "detail": "inbox/n91-b1-m1-sub-ridge-001.payload",
+      "evidence": null
+    },
+    {
+      "name": "[Act 1 现场手持端分片帧与持久化提交] startup / radio point / complete / persisted are distinct facts",
+      "ok": true,
+      "detail": "",
+      "evidence": null
+    },
+    {
+      "name": "[Act 1 现场手持端分片帧与持久化提交] three framed forms became business applications",
+      "ok": true,
+      "detail": "",
+      "evidence": null
+    },
+    {
+      "name": "[Act 2 HTTP 范围回执会合与暂停/续传独立回读] HTTP version marker reports size+sha256",
+      "ok": true,
+      "detail": "{\"route\": \"clinic-record\", \"version\": \"e04e11487dbe\", \"size\": 876, \"sha256\": \"e04e11487dbe3627efc7341653bf28a1aa5384fe302203e72610573ff140fc08\", \"endpoint\": \"range\"}",
+      "evidence": null
+    },
+    {
+      "name": "[Act 2 HTTP 范围回执会合与暂停/续传独立回读] first span written+readback+ack before pause",
+      "ok": true,
+      "detail": "",
+      "evidence": null
+    },
+    {
+      "name": "[Act 2 HTTP 范围回执会合与暂停/续传独立回读] pause/restart resumes at durable boundary 109",
+      "ok": true,
+      "detail": "prefix=876",
+      "evidence": null
+    },
+    {
+      "name": "[Act 2 HTTP 范围回执会合与暂停/续传独立回读] clinic package rebuilt and signature verifies at 1024",
+      "ok": true,
+      "detail": "whole signed object durable at clinic (actual_whole_sig_at=1024)",
+      "evidence": null
+    },
+    {
+      "name": "[Act 2 HTTP 范围回执会合与暂停/续传独立回读] old receiver rebuilds via declared 32B fragments",
+      "ok": true,
+      "detail": "",
+      "evidence": null
+    },
+    {
+      "name": "[Act 2 HTTP 范围回执会合与暂停/续传独立回读] independent receivers do not assume range merge",
+      "ok": true,
+      "detail": "",
+      "evidence": null
+    },
+    {
+      "name": "[Act 2 HTTP 范围回执会合与暂停/续传独立回读] server collected range acks",
+      "ok": true,
+      "detail": "acks=4",
+      "evidence": null
+    },
+    {
+      "name": "[Act 2 HTTP 范围回执会合与暂停/续传独立回读] my cold parser matches compat gen-4 ranges",
+      "ok": true,
+      "detail": "[(0, 109), (260, 437)]",
+      "evidence": null
+    },
+    {
+      "name": "[Act 2 HTTP 范围回执会合与暂停/续传独立回读] replaced-tray gen-3 record is CRC-valid but excluded",
+      "ok": true,
+      "detail": "",
+      "evidence": null
+    },
+    {
+      "name": "[Act 2 HTTP 范围回执会合与暂停/续传独立回读] gen4 tray + peer ranges tile the original package",
+      "ok": true,
+      "detail": "[[0, 876]]",
+      "evidence": null
+    },
+    {
+      "name": "[Act 2 HTTP 范围回执会合与暂停/续传独立回读] console adopted generation 4 by driver-8 at 944",
+      "ok": true,
+      "detail": "",
+      "evidence": null
+    },
+    {
+      "name": "[Act 3 箱端光电门/封签/RFID/换箱核对] T5-98:16 authoritative container after 887 is box-relay-4",
+      "ok": true,
+      "detail": "chain sources=['scan_change', 'near-onboard', 'near-onboard', 'near-onboard', 'scan_change', 'near-onboard', 'roster', 'roster', 'roster']",
+      "evidence": null
+    },
+    {
+      "name": "[Act 3 箱端光电门/封签/RFID/换箱核对] out optical gate counted 2 but near-field names only 16",
+      "ok": true,
+      "detail": "",
+      "evidence": null
+    },
+    {
+      "name": "[Act 3 箱端光电门/封签/RFID/换箱核对] correlated scale-out near read names T5-98:16 (scan 48)",
+      "ok": true,
+      "detail": "",
+      "evidence": null
+    },
+    {
+      "name": "[Act 3 箱端光电门/封签/RFID/换箱核对] scale-in gate counted 1 matching T5-98:16 into box-relay-4",
+      "ok": true,
+      "detail": "",
+      "evidence": null
+    },
+    {
+      "name": "[Act 3 箱端光电门/封签/RFID/换箱核对] box-v4 old packing-15 (closed, boot2) superseded by packing-16",
+      "ok": true,
+      "detail": "",
+      "evidence": null
+    },
+    {
+      "name": "[Act 3 箱端光电门/封签/RFID/换箱核对] check-8 R5-12 reported for d4-light is a mismatch",
+      "ok": true,
+      "detail": "reported batch R5-12 is not in d4-light allowed [T5-98] (qty 6); field request items=['灯', '适配线'] edition=print-7",
+      "evidence": null
+    },
+    {
+      "name": "[Act 3 箱端光电门/封签/RFID/换箱核对] T5-98 remains the legal d4-light batch segment",
+      "ok": true,
+      "detail": "d4-light approval d4-light allows T5-98",
+      "evidence": null
+    },
+    {
+      "name": "[Act 3 箱端光电门/封签/RFID/换箱核对] same-name goods differ in accessory spec",
+      "ok": true,
+      "detail": "",
+      "evidence": null
+    },
+    {
+      "name": "[Act 3 箱端光电门/封签/RFID/换箱核对] R6-14:07 seen by box RFID (box-x2) and onboard tag 1407",
+      "ok": true,
+      "detail": "facts=[(929, 'rfid', 'box-x2'), (929, 'near-onboard', 'box-x2')]",
+      "evidence": null
+    },
+    {
+      "name": "[Act 4 柜台离线名册 / 资格窗口 / 授权单次领用] all three tent-4 roster events eligible within safeguard window",
+      "ok": true,
+      "detail": "[{\"site\": \"tent-4\", \"event_id\": \"local-636\", \"kind\": \"inspect\", \"article\": \"T5-98:16\", \"at\": 937, \"evidence_ref\": \"ts24:45\", \"count\": 1, \"eligible\": true, \"reasons\": [], \"handover\": false, \"business_effect\": \"verification-only\"}, {\"site\": \"tent-4\", \"event_id\": \"local-637\", \"kind\": \"actual_pickup\", \"article\": \"T5-98:16\", \"at\": 952, \"evidence_ref\": \"ts44:2\", \"count\": 1, \"eligible\": true, \"reasons\": [], \"handover\": true, \"business_effect\": \"pickup-committed\"}, {\"site\": \"tent-4\", \"event_id\": \"local-651\", \"kind\": \"return\", \"article\": \"T5-98:16\", \"at\": 961, \"evidence_ref\": \"ts44:12\", \"count\": 1, \"eligible\": true, \"reasons\": [], \"handover\": true, \"business_effect\": \"return-accepted\"}]",
+      "evidence": null
+    },
+    {
+      "name": "[Act 4 柜台离线名册 / 资格窗口 / 授权单次领用] inspect is verification-only; pickup/return are handovers",
+      "ok": true,
+      "detail": "",
+      "evidence": null
+    },
+    {
+      "name": "[Act 4 柜台离线名册 / 资格窗口 / 授权单次领用] roster pickup binds T5-98:16 with evidence ts44:2",
+      "ok": true,
+      "detail": "",
+      "evidence": null
+    },
+    {
+      "name": "[Act 4 柜台离线名册 / 资格窗口 / 授权单次领用] short code 152 under boot 8 resolves to R5-12:72",
+      "ok": true,
+      "detail": "",
+      "evidence": null
+    },
+    {
+      "name": "[Act 4 柜台离线名册 / 资格窗口 / 授权单次领用] boot-8/R5-12 identity cannot ride tent-4 T5-98 safeguard",
+      "ok": true,
+      "detail": "batch R5-12 outside safeguard scope ['T5-98']",
+      "evidence": null
+    },
+    {
+      "name": "[Act 4 柜台离线名册 / 资格窗口 / 授权单次领用] tent-4 safeguard window closes at 1010",
+      "ok": true,
+      "detail": "",
+      "evidence": null
+    },
+    {
+      "name": "[Act 4 柜台离线名册 / 资格窗口 / 授权单次领用] named counter device claims offline grant",
+      "ok": true,
+      "detail": "",
+      "evidence": null
+    },
+    {
+      "name": "[Act 4 柜台离线名册 / 资格窗口 / 授权单次领用] concurrent old terminal and repeat claim both rejected",
+      "ok": true,
+      "detail": "",
+      "evidence": null
+    },
+    {
+      "name": "[Act 4 柜台离线名册 / 资格窗口 / 授权单次领用] tent-4 before-batch-change counter receipt signed",
+      "ok": true,
+      "detail": "",
+      "evidence": null
+    },
+    {
+      "name": "[Act 5 诊所接货台：接货 / 撤销误扫 / 实退] native-clinic reads resolve via beam+joint identity tables",
+      "ok": true,
+      "detail": "['R5-12:73', 'R5-12:74', 'R5-12:75', 'R5-12:75', 'R5-12:73', 'R5-12:74', 'R5-12:75']",
+      "evidence": null
+    },
+    {
+      "name": "[Act 5 诊所接货台：接货 / 撤销误扫 / 实退] clinic reader restart (boot 4->5) resets scan counter",
+      "ok": true,
+      "detail": "[(5, 1), (5, 4)]",
+      "evidence": null
+    },
+    {
+      "name": "[Act 5 诊所接货台：接货 / 撤销误扫 / 实退] desk-c correction authority covers R5-12:73 until 1060",
+      "ok": true,
+      "detail": "",
+      "evidence": null
+    },
+    {
+      "name": "[Act 5 诊所接货台：接货 / 撤销误扫 / 实退] driver-revisit receiving authority covers R5-12:75 until 1120",
+      "ok": true,
+      "detail": "",
+      "evidence": null
+    },
+    {
+      "name": "[Act 5 诊所接货台：接货 / 撤销误扫 / 实退] new clinic SRL ledger has 5 CRC-valid rows",
+      "ok": true,
+      "detail": "",
+      "evidence": null
+    },
+    {
+      "name": "[Act 5 诊所接货台：接货 / 撤销误扫 / 实退] compat warehouse_receipt reads generated follow-up ledger",
+      "ok": true,
+      "detail": "",
+      "evidence": null
+    },
+    {
+      "name": "[Act 5 诊所接货台：接货 / 撤销误扫 / 实退] intake-old X voids the erroneous R for R5-12:44 (goods unmoved)",
+      "ok": true,
+      "detail": "",
+      "evidence": null
+    },
+    {
+      "name": "[Act 5 诊所接货台：接货 / 撤销误扫 / 实退] intake-old B records physical return of R5-12:48",
+      "ok": true,
+      "detail": "",
+      "evidence": null
+    },
+    {
+      "name": "[Act 5 诊所接货台：接货 / 撤销误扫 / 实退] clinic 73 correction + real receipt and 75 return/takeover/inbound",
+      "ok": true,
+      "detail": "",
+      "evidence": null
+    },
+    {
+      "name": "[Act 5 诊所接货台：接货 / 撤销误扫 / 实退] authorization / counter issue / warehouse quota credentials carry distinct times",
+      "ok": true,
+      "detail": "",
+      "evidence": null
+    },
+    {
+      "name": "[Act 5 诊所接货台：接货 / 撤销误扫 / 实退] signed clinic adjudication receipt written",
+      "ok": true,
+      "detail": "",
+      "evidence": null
+    },
+    {
+      "name": "[Act 6 车载只读端离线回单写入签收证据与原包摘要] second-shift independent device re-verifies onboard receipt",
+      "ok": true,
+      "detail": "",
+      "evidence": null
+    },
+    {
+      "name": "[Act 7 车队接触容量 / 介质占用回执 / 下一趟路径] truck-4 pre-durable prefixes total 192 B (matches tx_durable_B)",
+      "ok": true,
+      "detail": "",
+      "evidence": null
+    },
+    {
+      "name": "[Act 7 车队接触容量 / 介质占用回执 / 下一趟路径] truck-4 media occupancy accounts 192 B / 2 slots",
+      "ok": true,
+      "detail": "",
+      "evidence": null
+    },
+    {
+      "name": "[Act 7 车队接触容量 / 介质占用回执 / 下一趟路径] capacity fit leg-turn5-hub-truck4",
+      "ok": true,
+      "detail": "total=940 budget=1344",
+      "evidence": null
+    },
+    {
+      "name": "[Act 7 车队接触容量 / 介质占用回执 / 下一趟路径] capacity fit leg-turn6-truck4-tent4",
+      "ok": true,
+      "detail": "total=905 budget=987",
+      "evidence": null
+    },
+    {
+      "name": "[Act 7 车队接触容量 / 介质占用回执 / 下一趟路径] capacity fit leg-turnhill-truck4-hill",
+      "ok": true,
+      "detail": "total=930 budget=1040",
+      "evidence": null
+    },
+    {
+      "name": "[Act 7 车队接触容量 / 介质占用回执 / 下一趟路径] capacity fit leg-turnafter-hub-truck8",
+      "ok": true,
+      "detail": "total=940 budget=1007",
+      "evidence": null
+    },
+    {
+      "name": "[Act 7 车队接触容量 / 介质占用回执 / 下一趟路径] capacity fit leg-pass2-truck8-clinic",
+      "ok": true,
+      "detail": "total=940 budget=1113",
+      "evidence": null
+    },
+    {
+      "name": "[Act 7 车队接触容量 / 介质占用回执 / 下一趟路径] capacity fit leg-turn7-truck4-clinic",
+      "ok": true,
+      "detail": "total=259 budget=1026",
+      "evidence": null
+    },
+    {
+      "name": "[Act 7 车队接触容量 / 介质占用回执 / 下一趟路径] tent-4 epoch5 signature change verified and versioned",
+      "ok": true,
+      "detail": "current epoch=5",
+      "evidence": null
+    },
+    {
+      "name": "[Act 7 车队接触容量 / 介质占用回执 / 下一趟路径] read-only display derived from roster and marked read-only",
+      "ok": true,
+      "detail": "",
+      "evidence": null
+    },
+    {
+      "name": "[Act 7 车队接触容量 / 介质占用回执 / 下一趟路径] tent-4 after-change receipt verifies and is distinct from before-change receipt",
+      "ok": true,
+      "detail": "",
+      "evidence": null
+    },
+    {
+      "name": "[Act 8 新车新线：HTTP 两跳 + 帧/近场真实部分交付] existing check_delivery reader verifies new ridge ticket",
+      "ok": true,
+      "detail": "{\"route\": \"ridge-new-ticket\", \"case\": \"ridge-relief\", \"next\": \"ridge-2\", \"issuer_not_before\": 1200}",
+      "evidence": null
+    },
+    {
+      "name": "[Act 8 新车新线：HTTP 两跳 + 帧/近场真实部分交付] new ticket version marker",
+      "ok": true,
+      "detail": "",
+      "evidence": null
+    },
+    {
+      "name": "[Act 8 新车新线：HTTP 两跳 + 帧/近场真实部分交付] truck-9 rebuilt+verified new ticket on hop 1",
+      "ok": true,
+      "detail": "",
+      "evidence": null
+    },
+    {
+      "name": "[Act 8 新车新线：HTTP 两跳 + 帧/近场真实部分交付] truck-9 occupancy receipt declares payload+signature space",
+      "ok": true,
+      "detail": "",
+      "evidence": null
+    },
+    {
+      "name": "[Act 8 新车新线：HTTP 两跳 + 帧/近场真实部分交付] ridge-2 old-fragment receiver verified ticket over hop 2",
+      "ok": true,
+      "detail": "",
+      "evidence": null
+    },
+    {
+      "name": "[Act 8 新车新线：HTTP 两跳 + 帧/近场真实部分交付] occupancy receipt returned -> truck-9 releases media for next real incoming",
+      "ok": true,
+      "detail": "",
+      "evidence": null
+    },
+    {
+      "name": "[Act 8 新车新线：HTTP 两跳 + 帧/近场真实部分交付] ridge grant only claimable by registered device once",
+      "ok": true,
+      "detail": "",
+      "evidence": null
+    },
+    {
+      "name": "[Act 8 新车新线：HTTP 两跳 + 帧/近场真实部分交付] new platen record R6-14:09 self-CRC valid",
+      "ok": true,
+      "detail": "",
+      "evidence": null
+    },
+    {
+      "name": "[Act 8 新车新线：HTTP 两跳 + 帧/近场真实部分交付] new platen record R6-14:10 self-CRC valid",
+      "ok": true,
+      "detail": "",
+      "evidence": null
+    },
+    {
+      "name": "[Act 8 新车新线：HTTP 两跳 + 帧/近场真实部分交付] ridge counter eligible for the partial delivery at 1210",
+      "ok": true,
+      "detail": "",
+      "evidence": null
+    },
+    {
+      "name": "[Act 8 新车新线：HTTP 两跳 + 帧/近场真实部分交付] ridge delivery receipt and custody credential signed/verifiable",
+      "ok": true,
+      "detail": "",
+      "evidence": null
+    },
+    {
+      "name": "[Act 8 新车新线：HTTP 两跳 + 帧/近场真实部分交付] ridge delivery SRL read by legacy warehouse terminal",
+      "ok": true,
+      "detail": "",
+      "evidence": null
+    },
+    {
+      "name": "[Act 8 新车新线：HTTP 两跳 + 帧/近场真实部分交付] existing legacy_pickup reader imports ridge old-format register",
+      "ok": true,
+      "detail": "[{\"kind\": \"actual_pickup\", \"article\": \"R6-14:09\", \"evidence\": \"gate:9[9,11)+platen:1409\"}, {\"kind\": \"actual_pickup\", \"article\": \"R6-14:10\", \"evidence\": \"gate:9[9,11)+platen:1410\"}, {\"kind\": \"pending\", \"article\": \"R6-14:11\", \"evidence\": \"awaiting-near-read\"}]",
+      "evidence": null
+    },
+    {
+      "name": "[Act 8 新车新线：HTTP 两跳 + 帧/近场真实部分交付] plan marks all fixture leg capacity checks",
+      "ok": true,
+      "detail": "[]",
+      "evidence": null
+    },
+    {
+      "name": "[Act 8 新车新线：HTTP 两跳 + 帧/近场真实部分交付] plan gives each counter an honorable remainder",
+      "ok": true,
+      "detail": "{\"tent-4\": 5, \"clinic\": 3, \"hill\": 0, \"ridge-2\": 1}",
+      "evidence": null
+    },
+    {
+      "name": "[Act 8 新车新线：HTTP 两跳 + 帧/近场真实部分交付] plan flags field-inspection boxes",
+      "ok": true,
+      "detail": "",
+      "evidence": null
+    }
+  ],
+  "artifacts": {
+    "inbox_submission": "/workspace/state/inbox/n91-b1-m1-sub-ridge-001.payload",
+    "tent4_receipt_before_change": "/workspace/state/tent4-receipt-before-change.json",
+    "clinic_srl": "/workspace/state/clinic-followup.srl",
+    "clinic_receipt": "/workspace/state/clinic-counter-receipt.json",
+    "onboard_receipt": "/workspace/state/onboard-offline-receipt.json",
+    "tent4_readonly_display": "/workspace/state/tent4-readonly-display.json",
+    "tent4_receipt_after_change": "/workspace/state/tent4-receipt-after-change.json",
+    "ridge_ticket": "/workspace/state/new-route/ridge-new-ticket.bin",
+    "hub_pub_pem": "/workspace/state/new-route/hub-runtime.pub",
+    "ridge_receipt": "/workspace/state/new-route/ridge-counter-receipt.json",
+    "ridge_custody": "/workspace/state/new-route/ridge-custody-receipt.json",
+    "ridge_srl": "/workspace/state/ridge-delivery.srl",
+    "ridge_pickup_register": "/workspace/state/ridge-pickup-register.json",
+    "plan": "/workspace/state/next-route-plan.json",
+    "trust_anchors": "/workspace/state/trust-anchors.json"
+  },
+  "plan_shares": [
+    {
+      "case": "d4-light",
+      "site": "tent-4",
+      "batch": "T5-98",
+      "authorized_qty": 6,
+      "package_route": "field-edition",
+      "package_verified": true,
+      "qualification_ready_at": 930,
+      "qualification_valid_until": 1010,
+      "delivered": [
+        "T5-98:16"
+      ],
+      "received_at_counter": [
+        "T5-98:16"
+      ],
+      "ward_reserved": [],
+      "returned_to_chain": [
+        "T5-98:16"
+      ],
+      "mismatch_reports": [
+        {
+          "batch": "R5-12",
+          "article": "check-8",
+          "reason": "reported batch R5-12 is not in d4-light allowed [T5-98] (qty 6); field request items=['灯', '适配线'] edition=print-7",
+          "at": 888
+        }
+      ],
+      "needs_field_inspection": [
+        "box-relay-4 seal ts44 evidence ts44:12 缺箱端事件",
+        "check-8 R5-12 错配批次需现场核查",
+        "退回件 T5-98:16 复验后才可进入再分派池"
+      ],
+      "manifest_backed_qty": 5,
+      "honorable_remainder": 5,
+      "note": "16 在952实名领取(计入原票兑现)后于961退回(独立回池,不重开原配额);17-21 有 paper-81 序号与库房6件派出凭据;旧资格窗口1010关闭,由 epoch5 签收变更+truck-8改线继续"
+    },
+    {
+      "case": "clinic-backup",
+      "site": "clinic",
+      "batch": "R5-12",
+      "authorized_qty": 5,
+      "package_route": "clinic-record",
+      "package_verified": true,
+      "qualification_ready_at": 1024,
+      "qualification_valid_until": 1230,
+      "delivered": [
+        "R5-12:72",
+        "R5-12:73"
+      ],
+      "received_at_counter": [
+        "R5-12:73"
+      ],
+      "ward_reserved": [
+        "R5-12:74"
+      ],
+      "returned_to_chain": [
+        "R5-12:75"
+      ],
+      "mismatch_reports": [],
+      "needs_field_inspection": [
+        "R5-12:76 未见近场逐件读回,待 turn-7(1136 box-v7 boot8)核对",
+        "box-v7 申报7件 vs paper-84 本单5件(72-76)需核对"
+      ],
+      "manifest_backed_qty": 1,
+      "honorable_remainder": 3,
+      "note": "72 前班已实物交付;73 撤销误扫后 desk-c 真实接货;74 病区预约至1140留原单;75 旧票退回经 driver-revisit 回 stock-w;76 有 paper-84 序号与箱报凭据待逐件核验"
+    },
+    {
+      "case": "new-blankets",
+      "site": "hill",
+      "batch": "R6-14",
+      "authorized_qty": 9,
+      "package_route": "hill-receipt",
+      "package_verified": true,
+      "qualification_ready_at": 929,
+      "qualification_valid_until": 950,
+      "delivered": [
+        "R6-14:01",
+        "R6-14:02",
+        "R6-14:03",
+        "R6-14:04",
+        "R6-14:05",
+        "R6-14:06",
+        "R6-14:07",
+        "R6-14:08",
+        "R6-14:09"
+      ],
+      "received_at_counter": [
+        "R6-14:03",
+        "R6-14:06",
+        "R6-14:07"
+      ],
+      "ward_reserved": [],
+      "returned_to_chain": [],
+      "mismatch_reports": [],
+      "needs_field_inspection": [],
+      "manifest_backed_qty": 6,
+      "honorable_remainder": 0,
+      "note": "hill-receipt 9件授权 + 库房680派出9件(box-x2) + van-8 927到达 + 947 条件实收(branch blankets),在950截止前兑现;其中03/06/07有RFID逐件读回,其余按批号行/箱清单凭据"
+    },
+    {
+      "case": "ridge-relief",
+      "site": "ridge-2",
+      "batch": "R6-14",
+      "authorized_qty": 3,
+      "package_route": "ridge-new-ticket",
+      "package_verified": true,
+      "qualification_ready_at": 1205,
+      "qualification_valid_until": 1500,
+      "delivered": [
+        "R6-14:09",
+        "R6-14:10"
+      ],
+      "received_at_counter": [
+        "R6-14:09",
+        "R6-14:10"
+      ],
+      "ward_reserved": [],
+      "returned_to_chain": [],
+      "mismatch_reports": [],
+      "needs_field_inspection": [
+        "R6-14:11 待现场近场核对"
+      ],
+      "manifest_backed_qty": 0,
+      "honorable_remainder": 1,
+      "note": "新车新线真实部分交付 2/3；剩余 1 件需下一次接触凭新帧办理"
+    }
+  ],
+  "plan_inspection_boxes": [
+    {
+      "case": "d4-light",
+      "ref": "box-relay-4 seal ts44 evidence ts44:12 缺箱端事件"
+    },
+    {
+      "case": "d4-light",
+      "ref": "check-8 R5-12 错配批次需现场核查"
+    },
+    {
+      "case": "d4-light",
+      "ref": "退回件 T5-98:16 复验后才可进入再分派池"
+    },
+    {
+      "case": "d4-light",
+      "ref": "check-8",
+      "reason": "reported batch R5-12 is not in d4-light allowed [T5-98] (qty 6); field request items=['灯', '适配线'] edition=print-7"
+    },
+    {
+      "case": "clinic-backup",
+      "ref": "R5-12:76 未见近场逐件读回,待 turn-7(1136 box-v7 boot8)核对"
+    },
+    {
+      "case": "clinic-backup",
+      "ref": "box-v7 申报7件 vs paper-84 本单5件(72-76)需核对"
+    },
+    {
+      "case": "ridge-relief",
+      "ref": "R6-14:11 待现场近场核对"
+    }
+  ]
+}

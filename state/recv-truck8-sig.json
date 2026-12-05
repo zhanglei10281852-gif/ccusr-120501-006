@@ -1,0 +1,37 @@
+{
+ "receiver_id": "truck-8-hs-sig",
+ "route": "clinic-record-sig",
+ "total_size": 64,
+ "spans": [
+  {
+   "start": 0,
+   "end": 64,
+   "crc32": 2224531307,
+   "readback_ok": true,
+   "contiguous_prefix": 0
+  }
+ ],
+ "acks": [
+  {
+   "receiver": "truck-8-hs-sig",
+   "route": "clinic-record-sig",
+   "range": [
+    0,
+    64
+   ],
+   "bytes": 64,
+   "crc32": "8497a76b",
+   "readback_ok": true,
+   "durable_prefix": 0,
+   "durable_ranges": [
+    [
+     0,
+     64
+    ]
+   ],
+   "http_x_object_sha256": "d42d79b2bd39022e6c14ed1f3bfd0331545edebf49d1cd6e00fe8302a5e85649",
+   "at_server_s": 1024
+  }
+ ],
+ "blob": "/workspace/state/recv-truck8-sig.blob"
+}

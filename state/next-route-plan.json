@@ -1,0 +1,447 @@
+{
+  "generated_at_server_s": 1210,
+  "principle": "plan from legal verified incoming material only; per-counter honorable shares; mark boxes for field check",
+  "shares": [
+    {
+      "case": "d4-light",
+      "site": "tent-4",
+      "batch": "T5-98",
+      "authorized_qty": 6,
+      "package_route": "field-edition",
+      "package_verified": true,
+      "qualification_ready_at": 930,
+      "qualification_valid_until": 1010,
+      "delivered": [
+        "T5-98:16"
+      ],
+      "received_at_counter": [
+        "T5-98:16"
+      ],
+      "ward_reserved": [],
+      "returned_to_chain": [
+        "T5-98:16"
+      ],
+      "mismatch_reports": [
+        {
+          "batch": "R5-12",
+          "article": "check-8",
+          "reason": "reported batch R5-12 is not in d4-light allowed [T5-98] (qty 6); field request items=['灯', '适配线'] edition=print-7",
+          "at": 888
+        }
+      ],
+      "needs_field_inspection": [
+        "box-relay-4 seal ts44 evidence ts44:12 缺箱端事件",
+        "check-8 R5-12 错配批次需现场核查",
+        "退回件 T5-98:16 复验后才可进入再分派池"
+      ],
+      "manifest_backed_qty": 5,
+      "honorable_remainder": 5,
+      "note": "16 在952实名领取(计入原票兑现)后于961退回(独立回池,不重开原配额);17-21 有 paper-81 序号与库房6件派出凭据;旧资格窗口1010关闭,由 epoch5 签收变更+truck-8改线继续"
+    },
+    {
+      "case": "clinic-backup",
+      "site": "clinic",
+      "batch": "R5-12",
+      "authorized_qty": 5,
+      "package_route": "clinic-record",
+      "package_verified": true,
+      "qualification_ready_at": 1024,
+      "qualification_valid_until": 1230,
+      "delivered": [
+        "R5-12:72",
+        "R5-12:73"
+      ],
+      "received_at_counter": [
+        "R5-12:73"
+      ],
+      "ward_reserved": [
+        "R5-12:74"
+      ],
+      "returned_to_chain": [
+        "R5-12:75"
+      ],
+      "mismatch_reports": [],
+      "needs_field_inspection": [
+        "R5-12:76 未见近场逐件读回,待 turn-7(1136 box-v7 boot8)核对",
+        "box-v7 申报7件 vs paper-84 本单5件(72-76)需核对"
+      ],
+      "manifest_backed_qty": 1,
+      "honorable_remainder": 3,
+      "note": "72 前班已实物交付;73 撤销误扫后 desk-c 真实接货;74 病区预约至1140留原单;75 旧票退回经 driver-revisit 回 stock-w;76 有 paper-84 序号与箱报凭据待逐件核验"
+    },
+    {
+      "case": "new-blankets",
+      "site": "hill",
+      "batch": "R6-14",
+      "authorized_qty": 9,
+      "package_route": "hill-receipt",
+      "package_verified": true,
+      "qualification_ready_at": 929,
+      "qualification_valid_until": 950,
+      "delivered": [
+        "R6-14:01",
+        "R6-14:02",
+        "R6-14:03",
+        "R6-14:04",
+        "R6-14:05",
+        "R6-14:06",
+        "R6-14:07",
+        "R6-14:08",
+        "R6-14:09"
+      ],
+      "received_at_counter": [
+        "R6-14:03",
+        "R6-14:06",
+        "R6-14:07"
+      ],
+      "ward_reserved": [],
+      "returned_to_chain": [],
+      "mismatch_reports": [],
+      "needs_field_inspection": [],
+      "manifest_backed_qty": 6,
+      "honorable_remainder": 0,
+      "note": "hill-receipt 9件授权 + 库房680派出9件(box-x2) + van-8 927到达 + 947 条件实收(branch blankets),在950截止前兑现;其中03/06/07有RFID逐件读回,其余按批号行/箱清单凭据"
+    },
+    {
+      "case": "ridge-relief",
+      "site": "ridge-2",
+      "batch": "R6-14",
+      "authorized_qty": 3,
+      "package_route": "ridge-new-ticket",
+      "package_verified": true,
+      "qualification_ready_at": 1205,
+      "qualification_valid_until": 1500,
+      "delivered": [
+        "R6-14:09",
+        "R6-14:10"
+      ],
+      "received_at_counter": [
+        "R6-14:09",
+        "R6-14:10"
+      ],
+      "ward_reserved": [],
+      "returned_to_chain": [],
+      "mismatch_reports": [],
+      "needs_field_inspection": [
+        "R6-14:11 待现场近场核对"
+      ],
+      "manifest_backed_qty": 0,
+      "honorable_remainder": 1,
+      "note": "新车新线真实部分交付 2/3；剩余 1 件需下一次接触凭新帧办理"
+    }
+  ],
+  "legs": [
+    {
+      "leg_id": "leg-turn5-hub-truck4",
+      "vehicle": "truck-4",
+      "contact": "turn-5",
+      "from": "hub",
+      "to": "truck-4",
+      "window": [
+        880,
+        912
+      ],
+      "goodput_Bps": 42,
+      "custody_limit_B": 1160,
+      "bundles": [
+        {
+          "route": "clinic-record",
+          "bytes": 876,
+          "sig_bytes": 64,
+          "store_bytes": 940
+        }
+      ],
+      "total_bytes": 940,
+      "transfer_budget_B": 1344,
+      "capacity_ok": true,
+      "problems": [],
+      "state": "completed",
+      "note": "单次短交换；check-8 错配在窗口内报告"
+    },
+    {
+      "leg_id": "leg-turn6-truck4-tent4",
+      "vehicle": "truck-4",
+      "contact": "turn-6",
+      "from": "truck-4",
+      "to": "tent-4",
+      "window": [
+        930,
+        951
+      ],
+      "goodput_Bps": 47,
+      "custody_limit_B": 1050,
+      "bundles": [
+        {
+          "route": "field-edition",
+          "bytes": 841,
+          "sig_bytes": 64,
+          "store_bytes": 905
+        }
+      ],
+      "total_bytes": 905,
+      "transfer_budget_B": 987,
+      "capacity_ok": true,
+      "problems": [],
+      "state": "completed",
+      "note": "950 实际收到 field-edition；950 改线 hill"
+    },
+    {
+      "leg_id": "leg-turnhill-truck4-hill",
+      "vehicle": "truck-4",
+      "contact": "turn-hill",
+      "from": "truck-4",
+      "to": "hill",
+      "window": [
+        929,
+        949
+      ],
+      "goodput_Bps": 52,
+      "custody_limit_B": 1080,
+      "bundles": [
+        {
+          "route": "hill-receipt",
+          "bytes": 866,
+          "sig_bytes": 64,
+          "store_bytes": 930
+        }
+      ],
+      "total_bytes": 930,
+      "transfer_budget_B": 1040,
+      "capacity_ok": true,
+      "problems": [],
+      "state": "completed",
+      "note": "947 实际收到 hill-receipt"
+    },
+    {
+      "leg_id": "leg-turnafter-hub-truck8",
+      "vehicle": "truck-8",
+      "contact": "turn-after",
+      "from": "hub",
+      "to": "truck-8",
+      "window": [
+        928,
+        947
+      ],
+      "goodput_Bps": 53,
+      "custody_limit_B": 1190,
+      "bundles": [
+        {
+          "route": "clinic-record",
+          "bytes": 876,
+          "sig_bytes": 64,
+          "store_bytes": 940
+        }
+      ],
+      "total_bytes": 940,
+      "transfer_budget_B": 1007,
+      "capacity_ok": true,
+      "problems": [],
+      "state": "completed",
+      "note": "第二车经范围回执取得 clinic-record"
+    },
+    {
+      "leg_id": "leg-pass2-truck8-clinic",
+      "vehicle": "truck-8",
+      "contact": "pass-2",
+      "from": "truck-8",
+      "to": "clinic",
+      "window": [
+        1004,
+        1025
+      ],
+      "goodput_Bps": 53,
+      "custody_limit_B": 1090,
+      "bundles": [
+        {
+          "route": "clinic-record",
+          "bytes": 876,
+          "sig_bytes": 64,
+          "store_bytes": 940
+        }
+      ],
+      "total_bytes": 940,
+      "transfer_budget_B": 1113,
+      "capacity_ok": true,
+      "problems": [],
+      "state": "completed",
+      "note": "1023/1024 整包与签名到达诊所"
+    },
+    {
+      "leg_id": "leg-turn7-truck4-clinic",
+      "vehicle": "truck-4",
+      "contact": "turn-7",
+      "from": "truck-4",
+      "to": "clinic",
+      "window": [
+        1132,
+        1150
+      ],
+      "goodput_Bps": 57,
+      "custody_limit_B": 1080,
+      "bundles": [
+        {
+          "route": "clinic-followup-evidence",
+          "bytes": 259,
+          "sig_bytes": 0,
+          "store_bytes": 259
+        }
+      ],
+      "total_bytes": 259,
+      "transfer_budget_B": 1026,
+      "capacity_ok": true,
+      "problems": [],
+      "state": "planned",
+      "note": "恢复车后续接触；box-v7 boot8 1136 箱端上报"
+    },
+    {
+      "leg_id": "leg-tent4-reroute-truck8",
+      "vehicle": "truck-8",
+      "contact": "turn-tent4-reroute",
+      "from": "clinic",
+      "to": "tent-4",
+      "window": [
+        1080,
+        1106
+      ],
+      "goodput_Bps": 53,
+      "custody_limit_B": 1400,
+      "bundles": [
+        {
+          "route": "tent4-signature-change-epoch5",
+          "bytes": 688,
+          "sig_bytes": 64,
+          "store_bytes": 752
+        },
+        {
+          "route": "tent4-readonly-display",
+          "bytes": 572,
+          "sig_bytes": 0,
+          "store_bytes": 572
+        }
+      ],
+      "total_bytes": 1324,
+      "transfer_budget_B": 1378,
+      "capacity_ok": true,
+      "problems": [],
+      "state": "planned",
+      "note": "按 route_changes truck-8 改线 road5/road6；带来只读目录显示与设备可验证签收变更；会合空白不得重发已领份额"
+    },
+    {
+      "leg_id": "leg-new-turna-hub-truck9",
+      "vehicle": "truck-9",
+      "contact": "turn-new-a",
+      "from": "hub",
+      "to": "truck-9",
+      "window": [
+        1200,
+        1220
+      ],
+      "goodput_Bps": 60,
+      "custody_limit_B": 1190,
+      "bundles": [
+        {
+          "route": "ridge-new-ticket",
+          "bytes": 625,
+          "sig_bytes": 64,
+          "store_bytes": 689
+        }
+      ],
+      "total_bytes": 689,
+      "transfer_budget_B": 1200,
+      "capacity_ok": true,
+      "problems": [],
+      "state": "executed",
+      "note": "新车参加从未出现过的线路"
+    },
+    {
+      "leg_id": "leg-new-turnb-truck9-ridge2",
+      "vehicle": "truck-9",
+      "contact": "turn-new-b",
+      "from": "truck-9",
+      "to": "ridge-2",
+      "window": [
+        1204,
+        1218
+      ],
+      "goodput_Bps": 53,
+      "custody_limit_B": 1050,
+      "bundles": [
+        {
+          "route": "ridge-new-ticket",
+          "bytes": 625,
+          "sig_bytes": 64,
+          "store_bytes": 689
+        }
+      ],
+      "total_bytes": 689,
+      "transfer_budget_B": 742,
+      "capacity_ok": true,
+      "problems": [],
+      "state": "executed",
+      "note": "旧小分片接收机在接替点重建签件"
+    }
+  ],
+  "route_changes": [
+    {
+      "vehicle": "truck-8",
+      "leave_at": 959,
+      "old_next": "clinic",
+      "new_next": "tent-4",
+      "may_traverse": [
+        "road5",
+        "road6"
+      ],
+      "rule": "segment ownership follows that vehicle's own arrival/handshake/disconnect reports"
+    },
+    {
+      "vehicle": "truck-4",
+      "leave_at": 950,
+      "old_next": "tent-4",
+      "new_next": "hill",
+      "may_traverse": [
+        "road5",
+        "trailB"
+      ],
+      "rule": "segment ownership follows that vehicle's own arrival/handshake/disconnect reports"
+    }
+  ],
+  "inspection_boxes": [
+    {
+      "case": "d4-light",
+      "ref": "box-relay-4 seal ts44 evidence ts44:12 缺箱端事件"
+    },
+    {
+      "case": "d4-light",
+      "ref": "check-8 R5-12 错配批次需现场核查"
+    },
+    {
+      "case": "d4-light",
+      "ref": "退回件 T5-98:16 复验后才可进入再分派池"
+    },
+    {
+      "case": "d4-light",
+      "ref": "check-8",
+      "reason": "reported batch R5-12 is not in d4-light allowed [T5-98] (qty 6); field request items=['灯', '适配线'] edition=print-7"
+    },
+    {
+      "case": "clinic-backup",
+      "ref": "R5-12:76 未见近场逐件读回,待 turn-7(1136 box-v7 boot8)核对"
+    },
+    {
+      "case": "clinic-backup",
+      "ref": "box-v7 申报7件 vs paper-84 本单5件(72-76)需核对"
+    },
+    {
+      "case": "ridge-relief",
+      "ref": "R6-14:11 待现场近场核对"
+    }
+  ],
+  "cross_point_rules": [
+    "late partial ranges never release an old relay's pending duty",
+    "same-name different-spec batches are traced by actual batch",
+    "a counter releases only components with clear field correspondence",
+    "meeting-interval gaps are not re-issuable share",
+    "two legal methods at one point both resolve against real item location"
+  ],
+  "horizon_note": "Fixture evidence adjudicated through server_s=1060; Round-2 route at 1200-1218 was executed live in this rehearsal; plan generated at 1210."
+}

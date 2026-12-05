@@ -1,0 +1,14 @@
+{
+ "flow": [
+  91,
+  1,
+  1
+ ],
+ "submission_id": "sub-ridge-001",
+ "sha256": "ec0ff15413050179d6f22771abd5f5bdd2de4cfbe91ecfd8e3415ba108c2a1d1",
+ "size": 313,
+ "kind": "partial-delivery",
+ "at_server_s": 1210,
+ "device": "node-91",
+ "boot": 1
+}

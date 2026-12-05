@@ -1,0 +1,71 @@
+{
+  "facility": "ridge-2",
+  "device": "radio-desk-r2",
+  "directory": "ridge-catalog-1",
+  "device_boot": 1,
+  "safeguard": {
+    "valid": [
+      1200,
+      1500
+    ],
+    "issued_for": "ridge-2",
+    "holder": "desk-ridge",
+    "batch_scope": [
+      "R6-14"
+    ],
+    "proof": "ridge-new-ticket",
+    "facility_transfer_epoch": 1
+  },
+  "events": [
+    {
+      "kind": "actual_pickup",
+      "id": "ridge-local-001",
+      "short_code": 909,
+      "device_boot": 1,
+      "at": 1210,
+      "evidence_ref": "gate:9[9,11)+platen:1409",
+      "count": 1,
+      "branch": "ridge-new-ticket"
+    },
+    {
+      "kind": "actual_pickup",
+      "id": "ridge-local-002",
+      "short_code": 910,
+      "device_boot": 1,
+      "at": 1210,
+      "evidence_ref": "gate:9[9,11)+platen:1410",
+      "count": 1,
+      "branch": "ridge-new-ticket"
+    },
+    {
+      "kind": "pending",
+      "id": "ridge-pending-011",
+      "short_code": 911,
+      "device_boot": 1,
+      "at": 1211,
+      "evidence_ref": "awaiting-near-read",
+      "count": 1,
+      "branch": "ridge-new-ticket"
+    }
+  ],
+  "lookup": [
+    {
+      "device_boot": 1,
+      "short_code": 909,
+      "batch": "R6-14",
+      "article": "R6-14:09"
+    },
+    {
+      "device_boot": 1,
+      "short_code": 910,
+      "batch": "R6-14",
+      "article": "R6-14:10"
+    },
+    {
+      "device_boot": 1,
+      "short_code": 911,
+      "batch": "R6-14",
+      "article": "R6-14:11"
+    }
+  ]
+}

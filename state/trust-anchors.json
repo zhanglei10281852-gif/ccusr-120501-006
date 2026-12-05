@@ -1,0 +1,44 @@
+{
+  "fixture-hub-issuer": {
+    "public_hex": "f5252beb91ee78ab2db8bfdf03adcdf9bccf2d601eab336b9af74c42912c26ab",
+    "source": "fixtures/field-issuer.pub",
+    "used_for": [
+      "clinic-record",
+      "field-edition",
+      "hill-receipt"
+    ]
+  },
+  "hub-runtime": {
+    "public_hex": "034934a8e3fa5d5b523c910c04c3cd330549e801efd3e5e2842fb9b199e5fb38",
+    "used_for": [
+      "ridge-new-ticket",
+      "tent4-signature-change-epoch5"
+    ]
+  },
+  "ridge-desk-r2": {
+    "public_hex": "d8ecca3421d5475039a4915fabfb949fac825149d0daa9438c22c6c0b20cbb4a",
+    "used_for": [
+      "ridge-counter-receipt",
+      "ridge-custody-receipt"
+    ]
+  },
+  "clinic-desk-c": {
+    "public_hex": "e149c7380477dcf03e9044565b672c7736f3eee974de2960e2679ef4b0c6118a",
+    "used_for": [
+      "clinic-counter-receipt"
+    ]
+  },
+  "tent4-desk-vol2": {
+    "public_hex": "a40dbb162ff7d2e26009ebb843fb2d355eeeb1de5cb90de16ba6ec9769bfe829",
+    "used_for": [
+      "tent4-receipt-before-change",
+      "tent4-receipt-after-change"
+    ]
+  },
+  "onboard-reader": {
+    "public_hex": "be56d97c0b0be05817b38014743381630799131707ef26bc5eea5778599a5d01",
+    "used_for": [
+      "onboard-offline-receipt"
+    ]
+  }
+}

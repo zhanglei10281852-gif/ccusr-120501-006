@@ -1,0 +1,103 @@
+{
+ "receiver_id": "truck-8-hs",
+ "route": "clinic-record",
+ "total_size": 876,
+ "spans": [
+  {
+   "start": 0,
+   "end": 109,
+   "crc32": 2229416258,
+   "readback_ok": true,
+   "contiguous_prefix": 0
+  },
+  {
+   "start": 109,
+   "end": 529,
+   "crc32": 1790338874,
+   "readback_ok": true,
+   "contiguous_prefix": 109
+  },
+  {
+   "start": 529,
+   "end": 876,
+   "crc32": 4151301457,
+   "readback_ok": true,
+   "contiguous_prefix": 529
+  }
+ ],
+ "acks": [
+  {
+   "receiver": "truck-8-hs",
+   "route": "clinic-record",
+   "range": [
+    0,
+    109
+   ],
+   "bytes": 109,
+   "crc32": "84e23142",
+   "readback_ok": true,
+   "durable_prefix": 0,
+   "durable_ranges": [
+    [
+     0,
+     109
+    ]
+   ],
+   "http_x_object_sha256": "e04e11487dbe3627efc7341653bf28a1aa5384fe302203e72610573ff140fc08",
+   "at_server_s": 927
+  },
+  {
+   "receiver": "truck-8-hs",
+   "route": "clinic-record",
+   "range": [
+    109,
+    529
+   ],
+   "bytes": 420,
+   "crc32": "6ab6673a",
+   "readback_ok": true,
+   "durable_prefix": 109,
+   "durable_ranges": [
+    [
+     0,
+     109
+    ],
+    [
+     109,
+     529
+    ]
+   ],
+   "http_x_object_sha256": "e04e11487dbe3627efc7341653bf28a1aa5384fe302203e72610573ff140fc08",
+   "at_server_s": 946
+  },
+  {
+   "receiver": "truck-8-hs",
+   "route": "clinic-record",
+   "range": [
+    529,
+    876
+   ],
+   "bytes": 347,
+   "crc32": "f76fd551",
+   "readback_ok": true,
+   "durable_prefix": 529,
+   "durable_ranges": [
+    [
+     0,
+     109
+    ],
+    [
+     109,
+     529
+    ],
+    [
+     529,
+     876
+    ]
+   ],
+   "http_x_object_sha256": "e04e11487dbe3627efc7341653bf28a1aa5384fe302203e72610573ff140fc08",
+   "at_server_s": 946
+  }
+ ],
+ "blob": "/workspace/state/recv-truck8-clinic.blob"
+}
