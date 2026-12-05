@@ -30,9 +30,10 @@
       "id": "local-637",
       "short_code": 152,
       "device_boot": 7,
-      "at": 945,
+      "at": 952,
       "evidence_ref": "ts44:2",
-      "count": 1
+      "count": 1,
+      "branch": "field-edition"
     },
     {
       "kind": "return",
@@ -41,7 +42,8 @@
       "device_boot": 7,
       "at": 961,
       "evidence_ref": "ts44:12",
-      "count": 1
+      "count": 1,
+      "branch": "field-edition"
     }
   ],
   "lookup": [

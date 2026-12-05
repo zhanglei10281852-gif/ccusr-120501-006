@@ -30,7 +30,7 @@
         "truck-4"
       ],
       "from_s": 880,
-      "until_s": 910,
+      "until_s": 912,
       "goodput_Bps": 42,
       "custody_limit_B": 1160
     },

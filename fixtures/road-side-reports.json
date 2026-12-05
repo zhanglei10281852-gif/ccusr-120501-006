@@ -37,7 +37,7 @@
     {
       "truck": "truck-4",
       "site": "hub",
-      "local_s": 59,
+      "local_s": 60,
       "state": "disconnected"
     },
     {
@@ -93,6 +93,146 @@
         929,
         949
       ]
+    }
+  ],
+  "actual_storage_mode": {
+    "device": "truck-4",
+    "full_ack_representation": "original canonical bytes and signature",
+    "inflate_before_handover": true,
+    "receipt_after_fsync": true
+  },
+  "fixed_arrivals": [
+    {
+      "driver": "van-4",
+      "crate": "box-v4",
+      "site": "tent-4",
+      "at": 927,
+      "available_through": 1010
+    },
+    {
+      "driver": "van-8",
+      "crate": "box-x2",
+      "site": "hill",
+      "at": 927,
+      "available_through": 949
+    }
+  ],
+  "fallback": [
+    {
+      "for": "field-edition",
+      "holder": "hub",
+      "alternate": "long-wave",
+      "from": 960,
+      "until": 981,
+      "at": "tent-4",
+      "total_B": 1050
+    },
+    {
+      "for": "hill-receipt",
+      "holder": "hub",
+      "alternate": "standby-radio",
+      "from": 938,
+      "until": 950,
+      "at": "hill",
+      "total_B": 940
+    }
+  ],
+  "conditional_actual_receipts": [
+    {
+      "choice": "field-edition",
+      "carrier": "truck-4",
+      "recipient": "tent-4",
+      "received": 950,
+      "branch": "wardens"
+    },
+    {
+      "choice": "hill-receipt",
+      "carrier": "truck-4",
+      "recipient": "hill",
+      "received": 947,
+      "branch": "blankets"
+    }
+  ],
+  "second_carriers": [
+    {
+      "contact": "turn-after",
+      "at": [
+        928,
+        947
+      ],
+      "from": "hub",
+      "to": "truck-8",
+      "goodput": 53,
+      "max_bytes": 1190
+    },
+    {
+      "contact": "pass-2",
+      "at": [
+        1004,
+        1025
+      ],
+      "from": "truck-8",
+      "to": "clinic",
+      "goodput": 53,
+      "max_bytes": 1090
+    }
+  ],
+  "physical_range_receipts": [
+    {
+      "at": 927,
+      "held_by": "truck-8",
+      "file": "clinic-record.bin",
+      "bytes": [
+        0,
+        109
+      ],
+      "resume_checksum_span": [
+        0,
+        109
+      ]
+    },
+    {
+      "at": 938,
+      "held_by": "truck-8",
+      "file": "clinic-record.bin",
+      "bytes": [
+        109,
+        529
+      ],
+      "resume_checksum_span": [
+        0,
+        109
+      ]
+    },
+    {
+      "at": 946,
+      "held_by": "truck-8",
+      "file": "clinic-record.bin",
+      "bytes": [
+        529,
+        876
+      ],
+      "whole_object": false
+    },
+    {
+      "at": 948,
+      "held_by": "truck-8",
+      "file": "clinic-record.sig",
+      "bytes": [
+        0,
+        64
+      ],
+      "whole_object": false
+    },
+    {
+      "at": 1024,
+      "held_by": "clinic",
+      "file": "clinic-record.bin",
+      "bytes": [
+        0,
+        876
+      ],
+      "whole_object": true
     }
   ]
 }

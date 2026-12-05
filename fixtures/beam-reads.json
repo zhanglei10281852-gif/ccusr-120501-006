@@ -36,5 +36,21 @@
       "raw": 1407,
       "article": "R6-14:07"
     }
+  ],
+  "paired_triggers": [
+    {
+      "origin": "scale-out-4",
+      "crate_index": 4,
+      "near_field_scan": 48,
+      "optical_gate_index": 46,
+      "door_event": 45
+    },
+    {
+      "origin": "scale-in-44",
+      "crate_index": 44,
+      "near_field_scan": 19,
+      "optical_gate_index": 19,
+      "door_event": 2
+    }
   ]
 }
