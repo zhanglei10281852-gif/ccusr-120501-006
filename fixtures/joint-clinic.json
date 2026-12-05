@@ -1,0 +1,134 @@
+{
+  "case": "clinic-followup-2",
+  "branch": "keep-valid-tape",
+  "actual_whole_sig_at": 1024,
+  "start_s": 1025,
+  "identities": {
+    "1272": "R5-12:72",
+    "1273": "R5-12:73",
+    "1274": "R5-12:74",
+    "1275": "R5-12:75"
+  },
+  "actors": [
+    {
+      "role": "clinic-desk",
+      "owner": "desk-c",
+      "can_correct": [
+        "R5-12:73"
+      ],
+      "until": 1060
+    },
+    {
+      "role": "replacement-driver",
+      "owner": "driver-revisit",
+      "can_receive": [
+        "R5-12:75"
+      ],
+      "until": 1120
+    }
+  ],
+  "previous_facts": [
+    {
+      "ref": "old-pickup-72",
+      "article": "R5-12:72",
+      "state": "physically given"
+    },
+    {
+      "ref": "old-scan-73",
+      "article": "R5-12:73",
+      "state": "scan only",
+      "has_delivery_receipt": false
+    },
+    {
+      "ref": "hold-until-74",
+      "article": "R5-12:74",
+      "state": "ward reservation",
+      "until": 1140
+    }
+  ],
+  "actual_joint": [
+    {
+      "trigger": 141,
+      "near": [
+        4,
+        51
+      ],
+      "at": 1025,
+      "gate": 1,
+      "crate": 7
+    },
+    {
+      "trigger": 142,
+      "near": [
+        4,
+        52
+      ],
+      "at": 1026,
+      "gate": 1,
+      "crate": 7
+    },
+    {
+      "trigger": 143,
+      "near": [
+        4,
+        55
+      ],
+      "at": 1028,
+      "gate": 1,
+      "crate": 71,
+      "return_token": "old-ret-75"
+    },
+    {
+      "trigger": 146,
+      "near": [
+        4,
+        58
+      ],
+      "at": 1037,
+      "gate": 1,
+      "crate": 71,
+      "return_token": "old-ret-75"
+    },
+    {
+      "trigger": 150,
+      "near": [
+        4,
+        61
+      ],
+      "at": 1041,
+      "gate": 1,
+      "crate": 7,
+      "handover": "desk-c"
+    },
+    {
+      "trigger": 157,
+      "near": [
+        5,
+        4
+      ],
+      "at": 1045,
+      "gate": 1,
+      "crate": 72,
+      "handover": "driver-revisit"
+    }
+  ],
+  "handoff": [
+    {
+      "driver": "driver-revisit",
+      "session": "outbound-99",
+      "adopt_at": 1044,
+      "already_held": [
+        "R5-12:75"
+      ],
+      "stock_location": "crate-72"
+    }
+  ],
+  "expected_transport_constraints": {
+    "return_warehouse": "stock-w",
+    "handoff_deadline": 1053,
+    "secondary_contact_expected": [
+      1042,
+      1054
+    ]
+  }
+}
