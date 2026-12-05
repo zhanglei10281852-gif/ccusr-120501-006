@@ -1,0 +1,20 @@
+{
+  "tray": "radio-relay-8",
+  "generation": 4,
+  "cold_at": 928,
+  "next_contact": "turn-after",
+  "original": "clinic-record.bin",
+  "real_handover_window": [
+    928,
+    947
+  ],
+  "new_request_after": "clinic-followup-2",
+  "console_adoption": [
+    {
+      "at": 929,
+      "officer": "driver-8",
+      "accepted_generation": 4,
+      "received": "rows-9-13"
+    }
+  ]
+}
