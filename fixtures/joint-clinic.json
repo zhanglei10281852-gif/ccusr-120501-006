@@ -116,10 +116,21 @@
     {
       "driver": "driver-revisit",
       "session": "outbound-99",
-      "adopt_at": 1044,
-      "already_held": [
+      "at": 1044,
+      "self_reported_held": [
         "R5-12:75"
       ],
+      "not_a_receiving_confirmation": true,
+      "stock_location_claim": "crate-72"
+    },
+    {
+      "driver": "driver-revisit",
+      "session": "outbound-99",
+      "at": 1045,
+      "actual_accepted": [
+        "R5-12:75"
+      ],
+      "local_trigger": 157,
       "stock_location": "crate-72"
     }
   ],
